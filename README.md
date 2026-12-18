@@ -1,42 +1,70 @@
-<div align="center">
-Hi, I'm Anshul Bhuria 👋
-AI/ML Engineer in Progress · Computer Science Student
-I build practical software projects and explore how Machine Learning, Deep Learning, Computer Vision and Generative AI can solve real-world problems.
-![GitHub](https://img.shields.io/badge/GitHub-anshul--197106-181717?style=flat&logo=github)
-![Python](https://img.shields.io/badge/Python-learning%20%26%20building-3776AB?style=flat&logo=python&logoColor=white)
-![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)
-</div>
+# Hi, I'm Anshul Bhuria 👋
+
+### AI/ML Engineer | Computer Science Student
+
+I am passionate about building intelligent applications using Machine Learning, Deep Learning, Computer Vision and Generative AI.
+
+I enjoy solving real-world problems through AI-powered applications, working with datasets, training models and developing practical software solutions.
+
+## 🚀 About Me
+
+- 🎓 Computer Science Student specializing in AI & ML.
+- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
+- 🌱 Currently learning Computer Vision, NLP, LLMs and AI Agents.
+- 💻 Building practical AI/ML applications using Python.
+- 🎯 Aspiring AI/ML Engineer.
+
+## 🛠️ Technical Skills
+
+**Languages:** Python | Kotlin | SQL
+
+**AI & Machine Learning:** Machine Learning | Deep Learning | Computer Vision | NLP | Generative AI
+
+**Libraries:** NumPy | Pandas | Scikit-learn | TensorFlow | OpenCV
+
+**Tools:** Git | GitHub | Google Colab | Jupyter Notebook | VS Code | FastAPI
+
+## 🔥 Featured Projects
+
+### 🌱 PlantHealthAI
+AI-powered plant disease detection, severity estimation and simulated pesticide spraying system.
+
+**Technologies:** Python, Deep Learning, Computer Vision
+
+### 🧠 Mental Health Monitoring AI
+Research project focused on dataset preprocessing and machine-learning-based distress prediction.
+
+**Technologies:** Python, Machine Learning, Data Processing
+
+### 📝 Dreaddit Research
+Natural Language Processing experiments and comparative machine learning model evaluation.
+
+**Technologies:** Python, NLP, Machine Learning
+
+### 🚨 RakshaNet
+LLM-assisted disaster risk assessment and response planning platform.
+
+**Technologies:** Python, LLMs, RAG, Multi-Agent Systems
+
+### 🏟️ CourtBook
+Android application for sports-ground booking and management.
+
+**Technologies:** Kotlin, Jetpack Compose, Firebase
+
+## 📚 Currently Learning
+
+- Advanced Machine Learning
+- Convolutional Neural Networks
+- Transfer Learning and YOLO
+- Large Language Models
+- Retrieval-Augmented Generation
+- AI Agents and Model Deployment
+
+## 🤝 Connect With Me
+
+- GitHub: [anshul-197106](https://github.com/anshul-197106)
+- LinkedIn: ADD_YOUR_LINKEDIN_URL
+
 ---
-About
-🎓 Computer Science student focused on AI and Machine Learning.
-🧠 Exploring model development, dataset preparation, evaluation and deployment.
-🔭 Building projects across computer vision, NLP and intelligent applications.
-🌱 Currently strengthening Python, ML fundamentals, deep learning and LLM-based systems.
-🤝 Interested in internships, collaborative projects and entry-level AI/ML opportunities.
-Featured projects
-Project	What it explores	Technologies
-PlantHealthAI	Plant disease classification, severity estimation and simulated spraying logic.	Python · Deep Learning · Computer Vision
-Mental Health Monitoring	Research project involving authentic datasets, preprocessing and distress prediction.	Python · Data Processing · Machine Learning
-Dreaddit Research	NLP experiments and comparative model evaluation on the Dreaddit dataset.	Python · NLP · Machine Learning
-RakshaNet	Disaster risk assessment and response planning with LLM-assisted, multi-agent workflows.	Python · LLMs · RAG · Agents
-CourtBook	Android sports-ground booking application.	Kotlin · Jetpack Compose · Firebase
-> Project descriptions should reflect the current implementation. Replace links and remove any project that is not yet public or ready to show.
-Technical toolkit
-Languages: Python · Kotlin · SQL
-AI/ML: Machine Learning · Deep Learning · Computer Vision · NLP · Generative AI
-Libraries / frameworks: NumPy · Pandas · scikit-learn · TensorFlow · OpenCV · FastAPI
-Tools: Git · GitHub · Google Colab · Jupyter Notebook · VS Code
-> Keep only technologies you have used and can discuss in an interview. Add PyTorch, Hugging Face, LangChain or other tools only after hands-on use.
-What I focus on
-Preparing and understanding real-world datasets
-Training, comparing and evaluating machine-learning models
-Building useful interfaces around AI/ML workflows
-Documenting experiments, limitations and reproducible steps
-Connect
-GitHub: https://github.com/anshul-197106
-LinkedIn: ADD_LINKEDIN_URL
-Email: ADD_PUBLIC_PROFESSIONAL_EMAIL
----
-<div align="center">
-Learn continuously · Build honestly · Improve consistently
-</div>
+
+⭐ Always learning, building and exploring AI.
