@@ -63,7 +63,7 @@ Android application for sports-ground booking and management.
 ## 🤝 Connect With Me
 
 - GitHub: [anshul-197106](https://github.com/anshul-197106)
-- LinkedIn: ADD_YOUR_LINKEDIN_URL
+- LinkedIn: https://www.linkedin.com/in/anshul-bhuria/
 
 ---
 
